@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMBER — თანამედროვე სამზარეულო</title>
+<meta name="description" content="EMBER — ცეცხლზე მომზადებული სამზარეულო თბილისის გულში. მენიუ, შეთავაზებები და ჯავშანი.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ember-cursor" id="emberCursor" aria-hidden="true"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="siteNav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo">EMBER</a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" class="nav__link"><span>01</span>ჩვენ შესახებ</a>
+      <a href="#menu" class="nav__link"><span>02</span>მენიუ</a>
+      <a href="#offers" class="nav__link"><span>03</span>შეთავაზებები</a>
+      <a href="#gallery" class="nav__link"><span>04</span>ატმოსფერო</a>
+      <a href="#location" class="nav__link"><span>05</span>ლოკაცია</a>
+    </nav>
+    <a href="#reserve" class="nav__cta">მაგიდის დაჯავშნა</a>
+    <button class="nav__burger" id="navBurger" aria-label="მენიუს გახსნა" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero__blob" aria-hidden="true"></div>
+  <div class="hero__grain" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <p class="hero__eyebrow">ცეცხლზე. ღვინით. თბილისში.</p>
+    <h1 class="hero__title">
+      <span class="line">კერძი,</span>
+      <span class="line line--outline">რომელიც</span>
+      <span class="line">ცეცხლში</span>
+      <span class="line line--accent">იბადება</span>
+    </h1>
+    <p class="hero__subtitle">EMBER-ში სამზარეულოს გული ღია ცეცხლია — ածლის კვამლი, ალუბლის ხის შეშა და ინგრედიენტები, რომლებიც დილით ბაზრიდან მოდის სუფრაზე საღამოს.</p>
+    <div class="hero__actions">
+      <a href="#reserve" class="btn btn--primary">მაგიდის დაჯავშნა</a>
+      <a href="#menu" class="btn btn--ghost">მენიუს ნახვა</a>
+    </div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true">
+    <span>ჩამოსქროლეთ</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+  <div class="hero__ticker" aria-hidden="true">
+    <div class="hero__ticker-track">
+      <span>ღია ცეცხლის გრილი</span><span>•</span>
+      <span>ქართული ღვინის კარტა</span><span>•</span>
+      <span>სეზონური მენიუ</span><span>•</span>
+      <span>ყოველდღე 12:00–24:00</span><span>•</span>
+      <span>ღია ცეცხლის გრილი</span><span>•</span>
+      <span>ქართული ღვინის კარტა</span><span>•</span>
+      <span>სეზონური მენიუ</span><span>•</span>
+      <span>ყოველდღე 12:00–24:00</span><span>•</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT / SIGNATURE ===== -->
+<section class="about" id="about">
+  <div class="about__media">
+    <div class="about__frame">
+      <div class="about__flame" aria-hidden="true">
+        <svg viewBox="0 0 200 260" class="flame-svg">
+          <path class="flame-path flame-path--1" d="M100 10 C60 60 40 100 45 140 C48 165 65 185 100 185 C135 185 152 165 155 140 C160 100 140 60 100 10Z"/>
+          <path class="flame-path flame-path--2" d="M100 55 C80 85 68 110 72 135 C74 155 85 168 100 168 C115 168 126 155 128 135 C132 110 120 85 100 55Z"/>
+          <path class="flame-path flame-path--3" d="M100 100 C90 115 85 128 88 142 C90 152 94 158 100 158 C106 158 110 152 112 142 C115 128 110 115 100 100Z"/>
+        </svg>
+      </div>
+      <span class="about__stamp">EST. 2016<br>TBILISI</span>
+    </div>
+  </div>
+  <div class="about__copy">
+    <p class="eyebrow">ფილოსოფია</p>
+    <h2 class="about__title">სამზარეულო, რომელსაც <em>კვამლის სუნი</em> აქვს</h2>
+    <p class="about__text">EMBER დაარსდა ერთი იდეით — რომ საუკეთესო კერძი არა რთული ტექნიკით, არამედ პატიოსანი ცეცხლით იბადება. ჩვენი შეფები დღეში 14 საათს ატარებენ ღია ნახშირზე, სადაც ხორცი, ბოსტნეული და თევზი ერთმანეთს ცვლის სამზარეულოს გულში.</p>
+    <div class="about__stats">
+      <div class="stat"><span class="stat__num">9</span><span class="stat__label">წელი გამოცდილება</span></div>
+      <div class="stat"><span class="stat__num">120+</span><span class="stat__label">ღვინის ეტიკეტი</span></div>
+      <div class="stat"><span class="stat__num">4.9</span><span class="stat__label">სტუმრის შეფასება</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+  <p class="eyebrow eyebrow--center">გემო</p>
+  <h2 class="section-title section-title--center">დღევანდელი <em>მენიუ</em></h2>
+
+  <div class="menu__tabs" id="menuTabs" role="tablist">
+    <button class="menu__tab is-active" role="tab" aria-selected="true" data-cat="starters">სტარტერები</button>
+    <button class="menu__tab" role="tab" aria-selected="false" data-cat="grill">ცეცხლზე</button>
+    <button class="menu__tab" role="tab" aria-selected="false" data-cat="mains">მთავარი კერძები</button>
+    <button class="menu__tab" role="tab" aria-selected="false" data-cat="desserts">დესერტი</button>
+    <button class="menu__tab" role="tab" aria-selected="false" data-cat="drinks">სასმელი</button>
+  </div>
+
+  <div class="ticket" id="menuTicket">
+    <div class="ticket__perf ticket__perf--top" aria-hidden="true"></div>
+
+    <ul class="ticket__list" data-cat="starters">
+      <li class="ticket__item"><span class="ticket__name">ბადრიჯნის ბრავადა კაკლით</span><span class="ticket__dots"></span><span class="ticket__price">18₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">ხაჭაპურის ჩიფსები, სულგუნით</span><span class="ticket__dots"></span><span class="ticket__price">14₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">შემწვარი ყველი, თაფლისა და კაკლის სოუსით</span><span class="ticket__dots"></span><span class="ticket__price">16₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">კვამლიანი ლობიო ქვევრში</span><span class="ticket__dots"></span><span class="ticket__price">15₾</span></li>
+    </ul>
+
+    <ul class="ticket__list is-hidden" data-cat="grill">
+      <li class="ticket__item"><span class="ticket__name">მწვადი მარილში დამწიფებული ხორცისგან</span><span class="ticket__dots"></span><span class="ticket__price">42₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">ცეცხლზე შემწვარი კალმახი, მწვანილით</span><span class="ticket__dots"></span><span class="ticket__price">38₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">ალუბლის ხის კვამლში ციცილა</span><span class="ticket__dots"></span><span class="ticket__price">34₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">ბოსტნეულის მიქსი მაყალზე</span><span class="ticket__dots"></span><span class="ticket__price">19₾</span></li>
+    </ul>
+
+    <ul class="ticket__list is-hidden" data-cat="mains">
+      <li class="ticket__item"><span class="ticket__name">ხინკალი კუპატით, ხახვის ერბოში</span><span class="ticket__dots"></span><span class="ticket__price">3₾ / ცალი</span></li>
+      <li class="ticket__item"><span class="ticket__name">ჩაქაფული ცეცხლზე შემწვარი ხბოსგან</span><span class="ticket__dots"></span><span class="ticket__price">36₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">ოჯახური ხაჭაპური, ცეცხლის ღუმელში</span><span class="ticket__dots"></span><span class="ticket__price">22₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">გორგოლაჭიანი მჭადი, ღვეზელით</span><span class="ticket__dots"></span><span class="ticket__price">17₾</span></li>
+    </ul>
+
+    <ul class="ticket__list is-hidden" data-cat="desserts">
+      <li class="ticket__item"><span class="ticket__name">ცეცხლზე დამწვარი მსხალი, ნაყინით</span><span class="ticket__dots"></span><span class="ticket__price">16₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">გოზინაყი, სახლში ფენილი</span><span class="ticket__dots"></span><span class="ticket__price">12₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">შავი შოკოლადის ფონდანი</span><span class="ticket__dots"></span><span class="ticket__price">18₾</span></li>
+    </ul>
+
+    <ul class="ticket__list is-hidden" data-cat="drinks">
+      <li class="ticket__item"><span class="ticket__name">საფერავი, ქვევრის, კახეთი</span><span class="ticket__dots"></span><span class="ticket__price">9₾ / ჭიქა</span></li>
+      <li class="ticket__item"><span class="ticket__name">რქაწითელი, ამბერი</span><span class="ticket__dots"></span><span class="ticket__price">9₾ / ჭიქა</span></li>
+      <li class="ticket__item"><span class="ticket__name">ბოსტნეულის სვეჟი გამოწური წვენი</span><span class="ticket__dots"></span><span class="ticket__price">10₾</span></li>
+      <li class="ticket__item"><span class="ticket__name">ცეცხლის ესპრესო მარტინი</span><span class="ticket__dots"></span><span class="ticket__price">17₾</span></li>
+    </ul>
+
+    <div class="ticket__perf ticket__perf--bottom" aria-hidden="true"></div>
+  </div>
+
+  <p class="menu__note">ფასები მითითებულია ლარში და მოიცავს მომსახურების საფასურს. ალერგიების შესახებ ჰკითხეთ ოფიციანტს.</p>
+</section>
+
+<!-- ===== OFFERS ===== -->
+<section class="offers" id="offers">
+  <div class="offers__head">
+    <p class="eyebrow">ამ კვირას</p>
+    <h2 class="section-title">შეთავაზებები, რომლებიც <em>ღირს</em></h2>
+  </div>
+  <div class="offers__grid">
+    <article class="offer-card offer-card--lg">
+      <span class="offer-card__tag">ორშ–ხუთ · 12:00–17:00</span>
+      <h3 class="offer-card__title">Business Lunch</h3>
+      <p class="offer-card__text">3-კურსიანი ლანჩი სტარტერით, მთავარი კერძით და დესერტით — სწრაფად და ცეცხლის გემოთი.</p>
+      <span class="offer-card__price">29₾ <small>ერთ სულზე</small></span>
+    </article>
+    <article class="offer-card">
+      <span class="offer-card__tag">ხუთშაბათი</span>
+      <h3 class="offer-card__title">ღვინის საღამო</h3>
+      <p class="offer-card__text">4 ჭიქა შერჩეული ქვევრის ღვინო + სომელიეს გაცნობა.</p>
+      <span class="offer-card__price">-20%</span>
+    </article>
+    <article class="offer-card">
+      <span class="offer-card__tag">ოჯახებისთვის</span>
+      <h3 class="offer-card__title">კვირის ბრანჩი</h3>
+      <p class="offer-card__text">ბავშვებისთვის უფასო დესერტი და თამაშის კუთხე.</p>
+      <span class="offer-card__price">კვირა 11:00–15:00</span>
+    </article>
+    <article class="offer-card">
+      <span class="offer-card__tag">დაბადების დღე</span>
+      <h3 class="offer-card__title">ცეცხლის ტორტი</h3>
+      <p class="offer-card__text">გამოგვიგზავნეთ თარიღი წინასწარ — სცენაზე ცეცხლით მოვამზადებთ.</p>
+      <span class="offer-card__price">საჩუქრად</span>
+    </article>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="gallery">
+  <p class="eyebrow eyebrow--center">ატმოსფერო</p>
+  <h2 class="section-title section-title--center">დარბაზი, სადაც <em>ცეცხლი</em> ჩანს</h2>
+  <div class="gallery__strip" id="galleryStrip">
+    <div class="gallery__cell gallery__cell--a"><span>ღია სამზარეულო</span></div>
+    <div class="gallery__cell gallery__cell--b"><span>ღვინის სარდაფი</span></div>
+    <div class="gallery__cell gallery__cell--c"><span>ტერასა საღამოს</span></div>
+    <div class="gallery__cell gallery__cell--d"><span>შეფის მაგიდა</span></div>
+    <div class="gallery__cell gallery__cell--e"><span>ცეცხლის გრილი</span></div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="reviews">
+  <div class="reviews__track" id="reviewsTrack">
+    <blockquote class="review"><p>„საუკეთესო მწვადი, რაც თბილისში მიმისინია — კვამლის არომატი კბილებამდე გახსოვს.“</p><cite>— ნინო, Tripadvisor</cite></blockquote>
+    <blockquote class="review"><p>„ატმოსფერო ისეთია, თითქოს ცეცხლთან ერთად სხედხართ. მომსახურება — უმაღლეს დონეზე.“</p><cite>— გიორგი, Google Reviews</cite></blockquote>
+    <blockquote class="review"><p>„ღვინის კარტა საოცარია, სომელიემ ზუსტად შეარჩია კერძთან წყვილი.“</p><cite>— მარიამ, Google Reviews</cite></blockquote>
+    <blockquote class="review"><p>„ბიზნეს ლანჩი 30 წუთში მოვასწარი და გემოც არ დაზარალებულა.“</p><cite>— დავით, Tripadvisor</cite></blockquote>
+  </div>
+</section>
+
+<!-- ===== RESERVATION ===== -->
+<section class="reserve" id="reserve">
+  <div class="reserve__inner">
+    <div class="reserve__copy">
+      <p class="eyebrow">ჯავშანი</p>
+      <h2 class="section-title">მაგიდა <em>ცეცხლთან</em> ახლოს?</h2>
+      <p class="reserve__text">შეავსეთ ფორმა და ჩვენი გუნდი 15 წუთში დაგიკავშირდებათ დასადასტურებლად. ჯგუფური ღონისძიებისთვის დაგვირეკეთ პირდაპირ.</p>
+      <a href="tel:+995322123456" class="reserve__phone">+995 322 12 34 56</a>
+    </div>
+    <form class="reserve__form" id="reserveForm" novalidate>
+      <div class="field">
+        <label for="rName">სახელი</label>
+        <input type="text" id="rName" name="name" placeholder="თქვენი სახელი" required>
+        <span class="field__error">გთხოვთ, მიუთითოთ სახელი</span>
+      </div>
+      <div class="field">
+        <label for="rPhone">ტელეფონი</label>
+        <input type="tel" id="rPhone" name="phone" placeholder="+995 5__ _ _ __" required>
+        <span class="field__error">გთხოვთ, მიუთითოთ ტელეფონი</span>
+      </div>
+      <div class="field field--row">
+        <div>
+          <label for="rDate">თარიღი</label>
+          <input type="date" id="rDate" name="date" required>
+          <span class="field__error">აირჩიეთ თარიღი</span>
+        </div>
+        <div>
+          <label for="rTime">დრო</label>
+          <input type="time" id="rTime" name="time" required>
+          <span class="field__error">აირჩიეთ დრო</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="rGuests">სტუმრების რაოდენობა</label>
+        <select id="rGuests" name="guests">
+          <option>1 სტუმარი</option>
+          <option selected>2 სტუმარი</option>
+          <option>3 სტუმარი</option>
+          <option>4 სტუმარი</option>
+          <option>5+ სტუმარი</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn--primary btn--block">დაჯავშნის მოთხოვნა</button>
+      <p class="reserve__success" id="reserveSuccess" role="status">მადლობა! თქვენი მოთხოვნა მიღებულია — მალე დაგიკავშირდებით.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== LOCATION ===== -->
+<section class="location" id="location">
+  <div class="boarding">
+    <div class="boarding__main">
+      <p class="eyebrow">ლოკაცია</p>
+      <h2 class="section-title">გვიპოვეთ <em>ცეცხლთან</em></h2>
+      <div class="boarding__grid">
+        <div class="boarding__item">
+          <span class="boarding__label">მისამართი</span>
+          <span class="boarding__value">ჭავჭავაძის გამზ. 37, თბილისი</span>
+        </div>
+        <div class="boarding__item">
+          <span class="boarding__label">სამუშაო საათები</span>
+          <span class="boarding__value">ორშ–კვირა · 12:00–24:00</span>
+        </div>
+        <div class="boarding__item">
+          <span class="boarding__label">ტელეფონი</span>
+          <span class="boarding__value">+995 322 12 34 56</span>
+        </div>
+        <div class="boarding__item">
+          <span class="boarding__label">ელ. ფოსტა</span>
+          <span class="boarding__value">hello@ember.ge</span>
+        </div>
+      </div>
+      <a href="https://www.openstreetmap.org/?mlat=41.7151&mlon=44.7773#map=15/41.7151/44.7773" target="_blank" rel="noopener" class="btn btn--ghost">გახსენით რუკაზე</a>
+    </div>
+    <div class="boarding__stub" aria-hidden="true">
+      <span class="boarding__stub-label">TABLE FOR</span>
+      <span class="boarding__stub-num">TWO</span>
+      <span class="boarding__stub-code">EMB · TBS</span>
+    </div>
+  </div>
+  <div class="map-frame">
+    <iframe
+      title="EMBER-ის მდებარეობა რუკაზე"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=44.7573%2C41.7051%2C44.7973%2C41.7251&layer=mapnik&marker=41.7151%2C44.7773"
+      loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer__inner">
+    <a href="#top" class="footer__logo">EMBER</a>
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h4>ნავიგაცია</h4>
+        <a href="#about">ჩვენ შესახებ</a>
+        <a href="#menu">მენიუ</a>
+        <a href="#offers">შეთავაზებები</a>
+        <a href="#location">ლოკაცია</a>
+      </div>
+      <div class="footer__col">
+        <h4>კონტაქტი</h4>
+        <a href="tel:+995322123456">+995 322 12 34 56</a>
+        <a href="mailto:hello@ember.ge">hello@ember.ge</a>
+        <a href="#location">ჭავჭავაძის გამზ. 37, თბილისი</a>
+      </div>
+      <div class="footer__col">
+        <h4>გამოგვყევით</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Tripadvisor</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 EMBER Restaurant. Copyright ყველა უფლება დაცულია.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
